@@ -15,9 +15,10 @@ Try it without installing: `claude --plugin-dir "J:/Jivee/Codes/AI Agent Skills/
 
 ## Sub-skills
 
-| Skill | Invoke | Does |
-| --- | --- | --- |
-| code-formatting | `/build-like-j:code-formatting` | Sets up Prettier as a dev dependency with `.prettierrc`, a `.prettierignore` that fits the stack, and `format` / `format:check` scripts |
+| Skill           | Invoke                          | Does                                                                                                                                                                     |
+| --------------- | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| code-formatting | `/build-like-j:code-formatting` | Sets up Prettier as a dev dependency with `.prettierrc`, a `.prettierignore` that fits the stack, and `format` / `format:check` scripts                                  |
+| phase-planning  | `/build-like-j:phase-planning`  | Splits a medium or large change into bottom-up phases in `docs/<feature>/`: an `index.md` status table plus one plan file per phase, each implemented in its own session |
 
 Each skill also triggers on its own when a request matches its `description`.
 
