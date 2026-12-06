@@ -1,5 +1,9 @@
 {
   "name": "build-like-j",
-  "description": "Skills that make an AI agent build software the way J does.",
-  "author": { "name": "Jiveetesh Mourya" }
+  "description": "Skills that make an AI coding agent build software the way J does, one practice per skill.",
+  "author": {
+    "name": "Jiveetesh Mourya",
+    "url": "https://github.com/JiveeteshMourya"
+  },
+  "repository": "https://github.com/JiveeteshMourya/build-like-j"
 }
