@@ -1,0 +1,11 @@
+{
+  "name": "build-like-j",
+  "owner": { "name": "Jiveetesh Mourya" },
+  "plugins": [
+    {
+      "name": "build-like-j",
+      "source": "./",
+      "description": "Skills that make an AI agent build software the way J does."
+    }
+  ]
+}
