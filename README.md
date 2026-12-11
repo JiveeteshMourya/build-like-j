@@ -6,10 +6,10 @@ They work in Claude Code as a plugin, and in Cursor, Codex, GitHub Copilot, Gemi
 
 ## Skills
 
-| Skill                                              | What it does                                                                                                                                                              |
-| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [code-formatting](skills/code-formatting/SKILL.md) | Sets up Prettier as a dev dependency with `.prettierrc`, a `.prettierignore` that fits the stack, and `format` / `format:check` scripts.                                  |
-| [phase-planning](skills/phase-planning/SKILL.md)   | Splits a medium or large change into bottom-up phases in `docs/<feature>/`: an `index.md` status table plus one plan file per phase, each implemented in its own session. |
+| Skill                                              | What it does                                                                                                                                                                                                                                  |
+| -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [code-formatting](skills/code-formatting/SKILL.md) | Sets up Prettier as a dev dependency with `.prettierrc`, a `.prettierignore` that fits the stack, and `format` / `format:check` scripts.                                                                                                      |
+| [phase-planning](skills/phase-planning/SKILL.md)   | Splits a medium or large change into bottom-up phases in `docs/<feature>/`: an `index.md` status table plus one plan file per phase, each implemented in its own session. Every commit waits for your review and goes to one branch you pick. |
 
 The agent loads a skill by itself when a task matches its `description`. To call one directly in Claude Code, type `/build-like-j:phase-planning` if you installed the plugin, or `/phase-planning` if you used the skills CLI.
 
